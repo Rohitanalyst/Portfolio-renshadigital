@@ -1,5 +1,12 @@
 const films = [
   {
+    title: 'Product concept commercial',
+    description: 'A short product concept film.',
+    id: 'VVeLuKa2XVg',
+    format: 'Product film',
+    portrait: false,
+  },
+  {
     title: 'Jewellery 3D commercial',
     description: 'A vertical product film concept built around jewellery detail and motion.',
     id: 'P7hJZbjpWeo',
@@ -27,7 +34,7 @@ export default function PortfolioFilms() {
             </h2>
           </div>
           <p className="max-w-md leading-7 text-[#c7beb2] lg:justify-self-end">
-            Two independent film concepts. Watch them here or open the full videos on YouTube.
+            Independent film concepts. Watch them here or open the full videos on YouTube.
           </p>
         </div>
 

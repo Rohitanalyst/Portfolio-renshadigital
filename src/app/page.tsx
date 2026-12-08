@@ -11,6 +11,7 @@ import WhyRensha from '@/components/WhyRensha';
 import FinalCTA from '@/components/FinalCTA';
 import ContactForm from '@/components/ContactForm';
 import Footer from '@/components/Footer';
+import FeaturedCaseStudy from '@/components/FeaturedCaseStudy';
 
 export default function HomePage() {
   return (
@@ -21,6 +22,7 @@ export default function HomePage() {
         <MarketingProof />
         <CreativeCampaigns />
         <PortfolioFilms />
+        <FeaturedCaseStudy />
         <SelectedWork />
         <CapabilitiesSection />
         <ProcessSection />
